@@ -1,0 +1,71 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+  <title>Projects | Gitanshi Real Estate LLP</title>
+  <meta name="description" content="Explore Gitanshi Real Estate LLP's real estate developments, including ongoing and completed residential and mixed-use projects.">
+
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,400;0,700;1,400&family=Lato:wght@300;400;700&display=swap" rel="stylesheet">
+
+  <link rel="stylesheet" href="css/styles.css">
+</head>
+
+<body data-page="projects">
+
+  <header id="site-header" role="banner"></header>
+
+  <main>
+
+    <!-- ═══════════════════════════════════════════
+         PAGE BANNER
+         ═══════════════════════════════════════════ -->
+    <div class="page-banner">
+      <div class="page-banner__bg" id="projects-banner-bg"></div>
+      <div class="page-banner__content">
+        <p class="page-banner__badge">Our Work</p>
+        <h1 class="page-banner__title">PROJECTS</h1>
+      </div>
+    </div>
+
+    <!-- ═══════════════════════════════════════════
+         PROJECTS GRID
+         Content: config.js → projects
+         ═══════════════════════════════════════════ -->
+    <section class="projects-section" aria-label="Project Portfolio">
+      <div class="container">
+        <div class="reveal" style="margin-bottom:1rem">
+          <p class="section-badge">Portfolio</p>
+          <h2 class="section-title">Our Projects</h2>
+          <div class="divider"></div>
+        </div>
+        <div class="projects-grid" id="projects-grid">
+          <!-- Cards rendered by script.js from config.js → projects -->
+        </div>
+      </div>
+    </section>
+
+    <section class="project-detail-section" id="view-project" aria-label="Project Details">
+      <div class="container">
+        <div class="reveal" style="margin-bottom:1rem">
+          <p class="section-badge">Project Snapshot</p>
+          <h2 class="section-title">View Project</h2>
+          <div class="divider"></div>
+        </div>
+        <div id="project-detail-content" class="project-detail-card reveal">
+          <!-- Rendered by script.js from config.js → projects -->
+        </div>
+      </div>
+    </section>
+
+  </main>
+
+  <footer id="site-footer" role="contentinfo"></footer>
+
+  <script src="js/config.js"></script>
+  <script src="js/script.js"></script>
+</body>
+</html>

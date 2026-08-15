@@ -1,0 +1,103 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+  <title>Gitanshi Real Estate LLP | Partnering in Progress, Building on Trust</title>
+  <meta name="description" content="Gitanshi Real Estate LLP develops modern residential and commercial spaces with structural integrity, transparent execution, and long-term value creation.">
+  <meta name="keywords" content="Gitanshi Real Estate LLP, joint venture development, residential construction, commercial projects, real estate development">
+  <meta property="og:title" content="Gitanshi Real Estate LLP">
+  <meta property="og:description" content="Building Together, Creating Value Forever.">
+  <meta property="og:type" content="website">
+
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,400;0,700;1,400&family=Lato:wght@300;400;700&display=swap" rel="stylesheet">
+
+  <link rel="stylesheet" href="css/styles.css">
+</head>
+
+<body data-page="home">
+
+  <!-- ═══════════════════════════════════════════
+       HEADER — rendered by script.js
+       ═══════════════════════════════════════════ -->
+  <header id="site-header" role="banner"></header>
+
+  <main>
+
+    <!-- ═══════════════════════════════════════════
+         HERO SLIDER
+         Content: config.js → hero.slides
+         ═══════════════════════════════════════════ -->
+    <section id="hero" aria-label="Hero"></section>
+
+        <!-- ═══════════════════════════════════════════
+          HIGHLIGHT
+          Content: config.js → highlight
+          ═══════════════════════════════════════════ -->
+    <section id="highlight" class="section" aria-label="About highlight"></section>
+
+    <!-- ═══════════════════════════════════════════
+         FEATURED PROJECT — PITAMPURA
+         Content: config.js → featuredProject
+         ═══════════════════════════════════════════ -->
+    <section id="featured-project" aria-label="Featured Project"></section>
+
+    <!-- ═══════════════════════════════════════════
+         INTERIOR CATEGORIES
+         Content: config.js → interiorCategories
+         ═══════════════════════════════════════════ -->
+    <section id="interior" class="section section--alt" aria-label="Interior Design">
+      <div class="container">
+        <div class="interior__header reveal" id="interior-header"></div>
+        <div class="interior__carousel-wrap">
+          <button class="carousel-arrow carousel-arrow--prev" id="interior-prev" aria-label="Previous">&#8249;</button>
+          <div class="interior__track-outer" id="interior-track-outer">
+            <div class="interior__track" id="interior-track"></div>
+          </div>
+          <button class="carousel-arrow carousel-arrow--next" id="interior-next" aria-label="Next">&#8250;</button>
+        </div>
+      </div>
+    </section>
+
+        <!-- ═══════════════════════════════════════════
+          ARCHITECTURE / GITANSHI ADVANTAGE
+          Content: config.js → architecture
+          ═══════════════════════════════════════════ -->
+        <section id="architecture" aria-label="Gitanshi Advantage"></section>
+
+    <!-- ═══════════════════════════════════════════
+         SPECIFICATIONS
+         Content: config.js → specifications
+         ═══════════════════════════════════════════ -->
+    <section id="specifications" class="section" aria-label="Specifications">
+      <div class="container">
+        <div class="spec__header reveal" id="spec-header"></div>
+        <div class="spec__grid" id="spec-grid"></div>
+      </div>
+    </section>
+
+    <!-- ═══════════════════════════════════════════
+         TEAM
+         Content: config.js → team
+         ═══════════════════════════════════════════ -->
+    <section id="team" aria-label="Leadership Team">
+      <div class="container">
+        <div class="team__header reveal" id="team-header"></div>
+        <div class="team__grid" id="team-grid"></div>
+      </div>
+    </section>
+
+  </main>
+
+  <!-- ═══════════════════════════════════════════
+       FOOTER — rendered by script.js
+       ═══════════════════════════════════════════ -->
+  <footer id="site-footer" role="contentinfo"></footer>
+
+  <script src="js/config.js"></script>
+  <script src="js/script.js"></script>
+</body>
+</html>

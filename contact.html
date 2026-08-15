@@ -1,0 +1,67 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+  <title>Contact | Gitanshi Real Estate LLP</title>
+  <meta name="description" content="Contact Gitanshi Real Estate LLP for joint ventures, real estate development partnerships, and project consultations.">
+
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,400;0,700;1,400&family=Lato:wght@300;400;700&display=swap" rel="stylesheet">
+
+  <link rel="stylesheet" href="css/styles.css">
+</head>
+
+<body data-page="contact">
+
+  <header id="site-header" role="banner"></header>
+
+  <main>
+
+    <!-- ═══════════════════════════════════════════
+         PAGE BANNER
+         ═══════════════════════════════════════════ -->
+    <div class="page-banner">
+      <div class="page-banner__bg" id="contact-banner-bg"></div>
+      <div class="page-banner__content">
+        <p class="page-banner__badge">Get In Touch</p>
+        <h1 class="page-banner__title">CONTACT US</h1>
+      </div>
+    </div>
+
+    <!-- ═══════════════════════════════════════════
+         CONTACT SECTION
+         Content: config.js → contact + social
+         ═══════════════════════════════════════════ -->
+    <section class="contact-section" aria-label="Contact Information and Form">
+
+      <!-- Left: Info — rendered by script.js -->
+      <div id="contact-info" class="reveal"></div>
+
+      <!-- Right: Form — rendered by script.js -->
+      <div class="contact-form-wrap reveal">
+        <p class="section-badge">Instant Query</p>
+        <h2 class="section-title">Send a Message</h2>
+        <form id="contact-form" class="contact-form" novalidate>
+          <!-- Fields rendered by script.js -->
+        </form>
+      </div>
+
+    </section>
+
+    <!-- ═══════════════════════════════════════════
+         MAP
+         Set contact.mapEmbedUrl in config.js to embed a Google Map.
+         ═══════════════════════════════════════════ -->
+    <div class="contact-map" id="contact-map"></div>
+
+  </main>
+
+  <footer id="site-footer" role="contentinfo"></footer>
+
+  <script src="js/config.js"></script>
+  <script src="js/script.js"></script>
+</body>
+</html>
