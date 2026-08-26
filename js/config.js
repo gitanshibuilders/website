@@ -192,7 +192,6 @@ const SITE_CONFIG = {
   /* ── Director's Desk Page ───────────────────────────── */
   director: {
     bannerImage: "https://images.unsplash.com/photo-1486325212027-8081e485255e?auto=format&fit=crop&w=1200&q=80",
-    photo:       "https://images.unsplash.com/photo-1560250097-0b93528c311a?auto=format&fit=crop&w=600&q=80",
     name:        "Gitanshi Leadership Team",
     title:       "Strategic Development Partners",
     messageParagraphs: [
