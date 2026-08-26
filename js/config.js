@@ -140,7 +140,6 @@ const SITE_CONFIG = {
       bio:      "To drive real estate excellence by transforming urban land parcels into sustainable, high-value developments through flexible joint-venture models, transparent operations, and superior construction quality.",
       ctaLabel: "READ MORE",
       ctaHref:  "about.html",
-      image:    "https://images.unsplash.com/photo-1560250097-0b93528c311a?auto=format&fit=crop&w=600&q=80",
       social: {
         linkedin:  "https://www.linkedin.com/",
         facebook:  "https://www.facebook.com/",
@@ -154,7 +153,6 @@ const SITE_CONFIG = {
       bio:      "To redefine joint-venture development by becoming the most trusted collaborator for landowners and investors while delivering enduring asset value, architectural excellence, and community-centered growth.",
       ctaLabel: "READ MORE",
       ctaHref:  "about.html",
-      image:    "https://images.unsplash.com/photo-1507003211169-0a1dd7228f2d?auto=format&fit=crop&w=600&q=80",
       social: {
         linkedin:  "https://www.linkedin.com/",
         facebook:  "https://www.facebook.com/",
